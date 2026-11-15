@@ -29,28 +29,46 @@ export function Footer() {
             </Link>
             <p className="footer-desc">{t('footerDesc')}</p>
 
-            <div className="footer-oss-note">
-              <p className="footer-oss-text">{t('footerOpenSourceNote')}</p>
-              <a
-                href="https://meliksah.org"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="footer-visit-link"
-              >
-                <span>{t('footerVisitCta')}</span>
-                <ArrowRightIcon />
-              </a>
-            </div>
+            <div className="footer-contact-compact" aria-label={t('footerContact')}>
+              <div className="footer-contact-links">
+                <a href="mailto:contact@metinmeliksah.com" className="footer-contact-item">
+                  <MailIcon />
+                  <span>contact@metinmeliksah.com</span>
+                </a>
+                <a
+                  href="https://metinmeliksah.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="footer-contact-item"
+                >
+                  <LinkIcon />
+                  <span>metinmeliksah.com</span>
+                </a>
+              </div>
 
-            <a
-              href="https://github.com/metinmeliksah/yt-meliksah"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="oss-pill"
-            >
-              <GitHubIcon />
-              <span>{t('openSourceBadge')}</span>
-            </a>
+              <div className="footer-social" aria-label={t('footerSocial')}>
+                <a
+                  href="https://github.com/metinmeliksah"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-link"
+                  aria-label="GitHub"
+                  title="GitHub"
+                >
+                  <GitHubIcon />
+                </a>
+                <a
+                  href="https://linkedin.com/in/metinmeliksah"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-link"
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
+                >
+                  <LinkedInIcon />
+                </a>
+              </div>
+            </div>
           </div>
 
           <div className="footer-section">
@@ -64,54 +82,38 @@ export function Footer() {
             </nav>
           </div>
 
-          <div className="footer-section">
-            <h3 className="footer-title">{t('footerContact')}</h3>
-            <div className="footer-links">
+          <aside className="footer-section footer-resources-col" aria-label={t('footerResourcesTitle')}>
+            <div className="footer-oss-eyebrow">
+              <span className="hero-dot" aria-hidden="true" />
+              <span>{t('openSourceBadge')}</span>
+            </div>
+
+            <p className="footer-oss-text">{t('footerOpenSourceNote')}</p>
+
+            <div className="footer-oss-actions">
               <a
-                href="https://metinmeliksah.com"
+                href="https://meliksah.org"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="footer-link with-icon"
+                className="footer-visit-row"
               >
-                <LinkIcon />
-                <span>metinmeliksah.com</span>
+                <span className="footer-visit-label">{t('footerVisitCta')}</span>
+                <span className="footer-visit-badge" aria-hidden="true">
+                  <ArrowRightIcon />
+                </span>
               </a>
-              <a href="mailto:info@metinmeliksah.com" className="footer-link with-icon">
-                <MailIcon />
-                <span>info@metinmeliksah.com</span>
-              </a>
+
               <a
                 href="https://github.com/metinmeliksah/yt-meliksah"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="footer-link with-icon"
+                className="footer-repo-link"
               >
                 <GitHubIcon />
                 <span>{t('sourceCode')}</span>
               </a>
             </div>
-
-            <div className="footer-social" aria-label={t('footerSocial')}>
-              <a
-                href="https://github.com/metinmeliksah"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-link"
-                aria-label="GitHub"
-              >
-                <GitHubIcon />
-              </a>
-              <a
-                href="https://linkedin.com/in/metinmeliksah"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="social-link"
-                aria-label="LinkedIn"
-              >
-                <LinkedInIcon />
-              </a>
-            </div>
-          </div>
+          </aside>
         </div>
 
         <div className="footer-bottom">

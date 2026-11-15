@@ -56,8 +56,12 @@ export function detectLocale() {
 export function getCookie(name) {
   const value = `; ${document.cookie}`
   const parts = value.split(`; ${name}=`)
-  if (parts.length === 2) return decodeURIComponent(parts.pop().split(';').shift())
-  return null
+  if (parts.length !== 2) return null
+  try {
+    return decodeURIComponent(parts.pop().split(';').shift())
+  } catch {
+    return null
+  }
 }
 
 export function setCookie(name, value, days) {
