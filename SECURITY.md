@@ -4,7 +4,7 @@
 
 If you discover a security vulnerability in this project, please report it responsibly instead of opening a public GitHub issue:
 
-- **Email**: info@metinmeliksah.com
+- **Email**: contact@metinmeliksah.com
 - **Subject**: `[SECURITY] yt-meliksah vulnerability report`
 
 Please include a clear description of the issue, steps to reproduce, and potential impact. We will acknowledge receipt and work on a fix promptly.
