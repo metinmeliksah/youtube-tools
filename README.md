@@ -17,7 +17,7 @@
     &nbsp;·&nbsp;
     <a href="./README.tr.md"><strong>Türkçe README</strong></a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/metinmeliksah/yt-meliksah/issues">Report Issue</a>
+    <a href="https://github.com/metinmeliksah/youtube-tools/issues">Report Issue</a>
   </p>
 
   <p>
@@ -75,8 +75,8 @@
 ### 2. Clone & Install
 
 ```bash
-git clone https://github.com/metinmeliksah/yt-meliksah.git
-cd yt-meliksah
+git clone https://github.com/metinmeliksah/youtube-tools.git
+cd youtube-tools
 npm install
 ```
 
@@ -183,6 +183,7 @@ Replace [`logo.png`](./logo.png) in the repository root to customize the wordmar
 
 - **Live Toolkit**: [yt.meliksah.org](https://yt.meliksah.org)
 - **More Info & Projects**: [meliksah.org](https://meliksah.org)
+- **GitHub Repository**: [github.com/metinmeliksah/youtube-tools](https://github.com/metinmeliksah/youtube-tools)
 - **Author**: Metin Melikşah Dermencioğlu ([metinmeliksah.com](https://metinmeliksah.com))
 - **Contact**: [contact@metinmeliksah.com](mailto:contact@metinmeliksah.com)
 - **GitHub / LinkedIn**: [@metinmeliksah](https://github.com/metinmeliksah) · [LinkedIn](https://linkedin.com/in/metinmeliksah)

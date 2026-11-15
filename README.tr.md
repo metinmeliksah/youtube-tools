@@ -17,7 +17,7 @@
     &nbsp;·&nbsp;
     <a href="./README.md"><strong>English README</strong></a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/metinmeliksah/yt-meliksah/issues">Hata Bildir</a>
+    <a href="https://github.com/metinmeliksah/youtube-tools/issues">Hata Bildir</a>
   </p>
 
   <p>
@@ -75,8 +75,8 @@
 ### 2. Repoyu Klonlayın ve Bağımlılıkları Kurun
 
 ```bash
-git clone https://github.com/metinmeliksah/yt-meliksah.git
-cd yt-meliksah
+git clone https://github.com/metinmeliksah/youtube-tools.git
+cd youtube-tools
 npm install
 ```
 
@@ -183,6 +183,7 @@ Header ve footer alanlarında kullanılan kelime işaretini değiştirmek için 
 
 - **Canlı Uygulama**: [yt.meliksah.org](https://yt.meliksah.org/tr)
 - **Detaylı Bilgi ve Projeler**: [meliksah.org](https://meliksah.org)
+- **GitHub Deposu**: [github.com/metinmeliksah/youtube-tools](https://github.com/metinmeliksah/youtube-tools)
 - **Geliştirici**: Metin Melikşah Dermencioğlu ([metinmeliksah.com](https://metinmeliksah.com))
 - **İletişim**: [contact@metinmeliksah.com](mailto:contact@metinmeliksah.com)
 - **GitHub / LinkedIn**: [@metinmeliksah](https://github.com/metinmeliksah) · [LinkedIn](https://linkedin.com/in/metinmeliksah)

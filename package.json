@@ -7,10 +7,10 @@
   "homepage": "https://yt.meliksah.org",
   "repository": {
     "type": "git",
-    "url": "https://github.com/metinmeliksah/yt-meliksah.git"
+    "url": "https://github.com/metinmeliksah/youtube-tools.git"
   },
   "bugs": {
-    "url": "https://github.com/metinmeliksah/yt-meliksah/issues"
+    "url": "https://github.com/metinmeliksah/youtube-tools/issues"
   },
   "keywords": [
     "youtube",

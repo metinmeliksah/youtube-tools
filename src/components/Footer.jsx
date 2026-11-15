@@ -104,7 +104,7 @@ export function Footer() {
               </a>
 
               <a
-                href="https://github.com/metinmeliksah/yt-meliksah"
+                href="https://github.com/metinmeliksah/youtube-tools"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-repo-link"
